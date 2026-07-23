@@ -1,0 +1,17 @@
+{
+  "name": "ADIFAL AGROVEST Field Operations",
+  "short_name": "AGROVEST",
+  "description": "Offline-capable ADIFAL AGROVEST farm operations",
+  "start_url": "/portal/farm",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#09213b",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

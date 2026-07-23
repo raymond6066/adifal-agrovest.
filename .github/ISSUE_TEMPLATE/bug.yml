@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a reproducible defect using fictional data only
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include PII, credentials, live bank details or provider payloads."
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual outcome
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Safe reproduction
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Affected role/workflow
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and environment
+    validations:
+      required: true

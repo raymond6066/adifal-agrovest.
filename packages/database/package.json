@@ -1,0 +1,23 @@
+{
+  "name": "@agrovest/database",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@agrovest/domain": "workspace:*",
+    "@agrovest/finance": "workspace:*",
+    "@agrovest/permissions": "workspace:*",
+    "bcryptjs": "^3.0.3",
+    "drizzle-orm": "0.45.2",
+    "pg": "^8.16.3",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.4",
+    "@types/pg": "^8.15.6"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@agrovest/worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@agrovest/config": "workspace:*",
+    "@agrovest/database": "workspace:*",
+    "@agrovest/documents": "workspace:*",
+    "@agrovest/domain": "workspace:*",
+    "@agrovest/notifications": "workspace:*",
+    "@agrovest/providers": "workspace:*",
+    "bullmq": "^5.67.2",
+    "ioredis": "^5.8.2"
+  }
+}

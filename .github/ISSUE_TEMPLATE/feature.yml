@@ -1,0 +1,23 @@
+name: Feature request
+description: Propose a product or operational improvement
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and affected users
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+    validations:
+      required: true
+  - type: textarea
+    id: controls
+    attributes:
+      label: Money, permission, privacy, compliance or provider implications
+    validations:
+      required: true

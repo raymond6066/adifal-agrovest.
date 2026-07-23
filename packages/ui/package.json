@@ -1,0 +1,16 @@
+{
+  "name": "@agrovest/ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "19.2.8"
+  },
+  "peerDependencies": {
+    "react": "19.2.8"
+  }
+}
