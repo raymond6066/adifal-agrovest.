@@ -6,5 +6,6 @@ playwright-report
 test-results
 work
 outputs
+ADIFAL_AGROVEST_CORRECTED_CODEX_MASTER_PROMPT.md
 packages/database/drizzle
 pnpm-lock.yaml
