@@ -33,6 +33,6 @@ The full non-browser gate was rerun after upgrading Nodemailer to 9.0.3 and over
 
 ## Environment limitations
 
-- The linked GitHub repository is named `raymond6066/adifal-agrovest.` (including the final period). The local source is committed, but publishing requires a Git transport credential or a repository bulk-import facility.
+- The linked GitHub repository is named `raymond6066/adifal-agrovest.` (including the final period). The completed tree and preserved master prompt are published on `main`.
 - The workspace-provided `.git` directory is protected by a deny ACL, so the local commit is stored in `.gitmeta` and is operated with `git --git-dir=.gitmeta --work-tree=.`.
 - Docker/provider sandboxes, production infrastructure, legal/compliance approval, penetration/load/accessibility certification and disaster-recovery rehearsal remain go-live gates. No such result is inferred from local tests.
